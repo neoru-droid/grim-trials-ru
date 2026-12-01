@@ -53,4 +53,4 @@
 Исходный словарь перевода опубликован в [`translations/ru_i2.json`](translations/ru_i2.json) под лицензией MIT. Нашли опечатку или неточность - создайте [Issue](https://github.com/neoru-droid/grim-trials-ru/issues/new/choose).
 
 Перевод сделан нейросетью и проверен в игре.
-Другие переводы автора: [каталог на neoru-droid.github.io](https://neoru-droid.github.io/) · [все руководства в Steam](https://steamcommunity.com/id/cd_tixo/myworkshopfiles/?section=guides)
+Обсуждение перевода в Steam: https://steamcommunity.com/app/2621930/discussions/0/568178626846065371/
