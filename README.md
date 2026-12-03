@@ -4,7 +4,7 @@
 
 ## Скачать
 
-**[Скачать русификатор v1.0 на GitHub Releases](https://github.com/neoru-droid/grim-trials-ru/releases/latest)** · [Как установить](#установка)
+**[Скачать русификатор v1.1 (0 .exe) на GitHub Releases](https://github.com/neoru-droid/grim-trials-ru/releases/latest)** · [Как установить](#установка) · **VirusTotal:** [0/64](https://www.virustotal.com/gui/file/ea2a69d3550aefec6597d72d3b81b95b86aa4e97c5a57ea53dfe2675e5b33d82)
 
 Проверено на версии Steam / ПК (`v1.0.20260820`, Unity 6000.3.0f1 IL2CPP x64).
 
@@ -32,21 +32,20 @@
 
 ## Установка
 
-### Windows
+### Windows (0 .exe)
 
-1. Скачайте архив `GrimTrials-RU-v1.0.zip` в разделе [Releases](https://github.com/neoru-droid/grim-trials-ru/releases/latest) и распакуйте его целиком в любую папку.
-2. Запустите `GrimTrials-RU-Setup.exe`, проверьте путь к папке игры и нажмите **«Установить русификатор»**.
-3. Если установщик не запускается, используйте `install-manual.bat` из архива.
-4. Для отката снова запустите `GrimTrials-RU-Setup.exe` и нажмите **«Вернуть оригинал»**.
+1. Скачайте архив `GrimTrials-RU-v1.1.zip` в разделе [Releases](https://github.com/neoru-droid/grim-trials-ru/releases/latest) и распакуйте его целиком в любую папку.
+2. Запустите `GrimTrials-RU-Install.bat`, проверьте путь к папке игры в окне установщика и нажмите **«Установить русификатор»**.
+3. Для отката снова запустите `GrimTrials-RU-Install.bat` и нажмите **«Вернуть оригинал»**.
 
 ### Steam Deck / Linux
 
 1. Распакуйте архив и запустите в терминале:
    ```bash
-   ./install-steamdeck.sh
+   chmod +x install-steamdeck.sh && ./install-steamdeck.sh
    ```
 2. Запускайте игру в Steam - дополнительные параметры запуска не требуются.
-3. Для удаления перевода выполните `./install-steamdeck.sh uninstall`.
+3. Для удаления перевода выполните `./install-steamdeck.sh --uninstall`.
 
 ## Открытый словарь
 
@@ -54,5 +53,4 @@
 
 Перевод сделан с помощью нейросети и проверен в игре.
 
-- [Страница перевода](https://neoru-droid.github.io/games/grim-trials/)
 - [Обсуждение перевода в Steam](https://steamcommunity.com/app/2621930/discussions/0/568178626846065371/)
